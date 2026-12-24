@@ -37,3 +37,10 @@
 - 走行状態の推定精度の向上
 - 位置情報の更新遅延への対応
 - 通知タイミングの改善
+
+## 参考にしたコード
+
+以下のコードは、ラフアンドレディ株式会社が公開した記事のサンプルを参考にしています。記事の執筆名は「春蔵」です。
+
+- `API Test/ContentViewModel.swift` — [MapKitを使用した場所のサジェスト表示、座標情報の取得](https://www.rough-and-ready.co.jp/n/n863087b2ff19)
+- `API Test/LocationEngine.swift` — [指定した場所の近くに着いた時にアラームを起動して通知する](https://www.rough-and-ready.co.jp/n/nd886cdadd287)
