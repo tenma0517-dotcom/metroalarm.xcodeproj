@@ -44,3 +44,7 @@
 
 - `API Test/ContentViewModel.swift` — [MapKitを使用した場所のサジェスト表示、座標情報の取得](https://www.rough-and-ready.co.jp/n/n863087b2ff19)
 - `API Test/LocationEngine.swift` — [指定した場所の近くに着いた時にアラームを起動して通知する](https://www.rough-and-ready.co.jp/n/nd886cdadd287)
+
+## API クレジット
+
+駅情報の取得に [HeartRails Express API](https://express.heartrails.com/api.html) を利用しています。
